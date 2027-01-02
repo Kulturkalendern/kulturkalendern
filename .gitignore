@@ -1,0 +1,7 @@
+data/
+dist/
+orig.html
+public.html
+kalla.html
+__pycache__/
+*.zip
